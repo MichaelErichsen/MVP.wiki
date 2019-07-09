@@ -25,6 +25,8 @@ Run `mvn clean verify` using `Run as` `Maven build`.
 # Plug-in project
 
 Create a folder and a plug-in project of the same name inside `bundles`.
+Run the product file of the plug-in as `Java Application`.
+Update the run configuration by adding required plug-ins and run again.
 
 # Create bundles build configuration
 
