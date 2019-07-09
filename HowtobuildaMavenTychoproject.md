@@ -38,3 +38,16 @@ Add a module statement in the root pom.xml for `bundles`.
 # Second test
 
 Run `mvn clean verify` again.
+
+# Issue
+
+[INFO] Resolving dependencies of MavenProject: net.myerichsen.tycho:net.myerichsen.tycho.plugin2:1.0.0-SNAPSHOT @ C:\Users\michael\git\net.myerichsen.tycho\net.myerichsen.tycho\bundles\net.myerichsen.tycho.plugin2\.polyglot.build.properties
+
+[DEBUG] No solution found because the problem is unsatisfiable.: [Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; javax.inject 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.swt 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.e4.ui.model.workbench 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.jface 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.e4.ui.services 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.e4.ui.workbench 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.e4.core.di 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.e4.ui.di 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.e4.core.contexts 0.0.0.; Unable to satisfy dependency from net.myerichsen.tycho.plugin2 1.0.0.qualifier to osgi.bundle; org.eclipse.core.runtime 0.0.0.; No solution found because the problem is unsatisfiable.]
+
+[INFO] {osgi.os=linux, osgi.ws=gtk, org.eclipse.update.install.features=true, osgi.arch=x86_64}
+[ERROR] Cannot resolve project dependencies:
+
+[ERROR]   Software being installed: net.myerichsen.tycho.plugin2 1.0.0.qualifier
+
+[ERROR]   Missing requirement: net.myerichsen.tycho.plugin2 1.0.0.qualifier requires 'osgi.bundle; javax.inject 0.0.0' but it could not be found
