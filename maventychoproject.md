@@ -16,3 +16,7 @@ See [Create pom in the root project](https://www.vogella.com/tutorials/EclipseTy
 Create a configuration folder with a general project of the same name inside it.
 Add a build configuration Project Object Model file called pom.xml.
 See [Create pom for the build configuration](https://www.vogella.com/tutorials/EclipseTycho/article.html#create-pom-for-the-build-configuration)
+
+# First test
+
+Run `mvn clean verify` using `Run as`.
