@@ -6,7 +6,8 @@ Main source: [Vogella: Eclipse Tycho for building plug-ins, OSGi bundles and Ecl
 
 Create a general project in Eclipse to con tain all other projects and files.
 Enable pomless Tycho builds by adding a .mvn/extensions.xml descriptor. 
-See [Enable pomless Tycho build](https://www.vogella.com/tutorials/EclipseTycho/article.html#enable-pomless-tycho-build) 
+See [Enable pomless Tycho build](https://www.vogella.com/tutorials/EclipseTycho/article.html#enable-pomless-tycho-build).
+ 
 Create subfolders bundles, features, and releng.
 Add a root Project Object Model file called pom.xml.
 See [Create pom in the root project](https://www.vogella.com/tutorials/EclipseTycho/article.html#create-pom-in-the-root-project)
