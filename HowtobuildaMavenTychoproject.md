@@ -14,10 +14,23 @@ See [Create pom in the root project](https://www.vogella.com/tutorials/EclipseTy
 
 # Build configuration
 
-Create a configuration folder with a general project of the same name inside it.
+Create a configuration folder in releng with a general project of the same name inside it.
 Add a build configuration Project Object Model file called `pom.xml`.
 See [Create pom for the build configuration](https://www.vogella.com/tutorials/EclipseTycho/article.html#create-pom-for-the-build-configuration)
 
 # First test
 
 Run `mvn clean verify` using `Run as`.
+
+# Plug-in project
+
+Create a folder and a plug-in project of the same name inside bundles.
+
+# Update bundles build configuration
+
+Add a module statement in the bundles pom.xml for the plug-in.
+Add a module statement in the root pom.xml for `bundles`.
+
+# Second test
+
+Run `mvn clean verify` again.
