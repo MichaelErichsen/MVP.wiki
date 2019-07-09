@@ -24,11 +24,11 @@ Run `mvn clean verify` using `Run as` `Maven build`.
 
 # Plug-in project
 
-Create a folder and a plug-in project of the same name inside bundles.
+Create a folder and a plug-in project of the same name inside `bundles`.
 
 # Create bundles build configuration
 
-Add a bundle Project Object Model file called `pom.xml` in bundles.
+Add a bundle Project Object Model file called `pom.xml` in `bundles`.
 See [Add pom for bundles directory](https://www.vogella.com/tutorials/EclipseTycho/article.html#add-pom-for-bundles-directory)
 
 Add a module statement in the root pom.xml for `bundles`.
