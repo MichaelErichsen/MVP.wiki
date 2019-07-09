@@ -20,7 +20,7 @@ See [Create pom for the build configuration](https://www.vogella.com/tutorials/E
 
 # First test
 
-Run `mvn clean verify` using `Run as`.
+Run `mvn clean verify` using `Run as` `Maven build`.
 
 # Plug-in project
 
